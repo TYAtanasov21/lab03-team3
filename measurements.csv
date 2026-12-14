@@ -1,0 +1,19 @@
+subtask,method,run,size_MB,create_zip_s,transfer_s,extract_s,total_s,notes
+7.1,USB2.0_large_file,1,1000,,96.92,,96.92,"PC A -> USB stick, USB 2.0 port"
+7.1,USB2.0_large_file,2,1000,,97.51,,97.51,"PC A -> USB stick, USB 2.0 port"
+7.1,USB2.0_large_file,3,1000,,97.71,,97.71,"PC A -> USB stick, USB 2.0 port"
+7.1,USB3.x_large_file,1,1000,,76.87,,76.87,"PC A -> USB stick, USB 3.x port"
+7.1,USB3.x_large_file,2,1000,,75.80,,75.80,"PC A -> USB stick, USB 3.x port"
+7.1,USB3.x_large_file,3,1000,,76.39,,76.39,"PC A -> USB stick, USB 3.x port"
+7.2,USB3.x_folder_1000_files,1,1000,,103.96,,103.96,"Measurements folder, USB 3.x port"
+7.2,USB3.x_folder_1000_files,2,1000,,104.78,,104.78,"Measurements folder, USB 3.x port"
+7.2,USB3.x_folder_1000_files,3,1000,,104.64,,104.64,"Measurements folder, USB 3.x port"
+7.3,Network_LocalSend,1,1000,,9.96,,9.96,LocalSend PC A -> PC B
+7.3,Network_LocalSend,2,1000,,9.75,,9.75,LocalSend PC A -> PC B
+7.3,Network_LocalSend,3,1000,,9.20,,9.20,LocalSend PC A -> PC B
+7.3,USB_journey,1,1000,,153.37,,153.37,"incl. eject, carry, copy to PC B"
+7.3,USB_journey,2,1000,,151.39,,151.39,"incl. eject, carry, copy to PC B"
+7.3,USB_journey,3,1000,,142.23,,142.23,"incl. eject, carry, copy to PC B"
+7.4,ZIP_network_LocalSend,1,223.93,21.79,2.67,10.62,35.08,7-Zip zip Normal; LocalSend
+7.4,ZIP_network_LocalSend,2,223.93,25.34,2.62,10.46,38.42,7-Zip zip Normal; LocalSend
+7.4,ZIP_network_LocalSend,3,223.93,19.81,2.36,10.38,32.55,7-Zip zip Normal; LocalSend
